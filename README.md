@@ -284,6 +284,7 @@ Hệ thống hiển thị trực quan thông số nhiệt độ hiện tại (t�
 <img width="493" height="462" alt="image" src="https://github.com/user-attachments/assets/b02c38d6-8a8d-4de6-8db4-bc9b841f6f5d" />
 
 <img width="578" height="274" alt="image" src="https://github.com/user-attachments/assets/3163a562-fb78-41cb-8766-6eaf41fc8c78" />
+<img width="1198" height="801" alt="image" src="https://github.com/user-attachments/assets/439ef6e4-16f6-436d-b21b-e35ee92be664" />
 
 
 
